@@ -38,4 +38,4 @@ To maintain transparency about development:
 
 ## Contact
 
-If you have any questions or feedback, please open an issue in the GitHub repository.
+This repository is archived and the maintainer is not providing support or responding to new issues or pull requests.

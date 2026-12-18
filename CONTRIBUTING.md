@@ -1,18 +1,18 @@
 # Contributing
 
-Thank you for your interest in improving the Vivaldi Tiled Tabs Visualizer Mod! We welcome feedback, bug reports, and contributions from the Vivaldi fanbase.
+> [!WARNING]
+> This repository is archived. The maintainer is not accepting bug reports, feature requests, pull requests, or questions about future compatibility.
 
-## How to Contribute
+The source remains available under the MIT license for reference or for anyone who chooses to fork and maintain it independently.
 
-1. **Submit Bug Reports & Suggestions**: Open a GitHub issue detailing what you observed, what you expected, and steps to reproduce.
-2. **Submit a Pull Request**:
-   - Fork the repository.
-   - Create a feature branch (`git checkout -b feature/amazing-feature`).
-   - Implement your changes.
-   - **Lint and test**: Run `pnpm install`, then `pnpm lint` and `pnpm test`. CI runs both on every pull request. See the [Development section](README.md#development) of the README.
-   - **Review Changes**: Review your code for security, memory leak risks, and UI performance bottlenecks. You can optionally use automated review tools like the **Qodo** extension in VS Code to assist with verification.
-   - Commit your changes clearly.
-   - Push your branch and open a Pull Request.
+## Forking and Independent Maintenance
+
+If you fork this project, treat the existing code and documentation as a starting point rather than an actively maintained baseline:
+
+- Review the latest Vivaldi UI compatibility before continuing.
+- Run `pnpm install`, `pnpm lint`, and `pnpm test` from the fork.
+- Revisit the security and privacy documentation before changing browser API usage or network behavior.
+- Maintain your fork's own issue tracker and support policy.
 
 ## Development & Debugging Guidelines
 
@@ -36,5 +36,3 @@ To debug the mod inside Vivaldi's UI:
 5. In the DevTools window:
    - Check the **Console** tab for logs/errors (you can toggle `TILE_DEBUG = true` in `custom.js` to enable console tracing).
    - Use the **Elements** tab to inspect `.tab` and `.tab-wrapper` elements to ensure the custom classes (`.tab-tiled-link`, `.tab-tiled-wrapper`) and CSS variables (`--tile-group-color`) are applied correctly.
-
-Thank you for helping make Vivaldi modding even better!

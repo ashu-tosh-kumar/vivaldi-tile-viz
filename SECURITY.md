@@ -2,11 +2,11 @@
 
 ## Supported Versions
 
-This mod only supports the latest active release version of the Vivaldi browser. As the mod relies directly on Vivaldi's internal UI structure and chrome APIs, updates are published directly to the main branch of this repository to maintain compatibility with new Vivaldi updates.
+This repository is archived and no longer receives maintenance or security updates. The mod has no officially supported Vivaldi versions.
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 1.x.x   | :white_check_mark: |
+| 1.x.x   | :x:                |
 
 ## Security Hardening
 
@@ -20,15 +20,12 @@ Because Vivaldi mods execute within the browser's own UI context (`window.html` 
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability, please do not disclose it publicly or open a public issue. Instead, report it securely by submitting a private advisory:
-
-- **Security Advisory URL**: [Submit a Vulnerability Report](https://github.com/ashu-tosh-kumar/vivaldi-tile-viz/security/advisories/new)
+This project is archived and no longer accepts or processes vulnerability reports.
 
 ### Vulnerability Disclosure Policy & Timelines
 
-We take the security of this project seriously and adhere to coordinated vulnerability disclosure best practices:
+This repository is archived, so vulnerability reports will not be investigated or patched:
 
-- **Initial Response & Acknowledgment**: Vulnerability reports will be acknowledged within 48 hours of receipt.
-- **Assessment**: The maintainer will investigate and validate the vulnerability within 7 days.
-- **Fix & Remediation**: A patch will be prepared and tested in private advisory workspaces.
-- **Disclosure Timeline**: A patched version and public security advisory disclosing the vulnerability will be published within 90 days of the initial report, or sooner once a fix has been verified.
+- **Response**: No response or maintenance activity is promised.
+- **Assessment**: Vulnerability reports will not be investigated or remediated.
+- **Disclosure**: Do not rely on this archived code for continued security support.

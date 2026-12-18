@@ -6,6 +6,10 @@
 <p align="center"><strong>Never lose track of your split-screen tabs again.</strong> vivaldi-tile-viz dynamically color-codes tiled tabs with clean, theme-aware accent bars. Free, open source, and nothing leaves your browser.</p>
 <p align="center">Interactive showcase &amp; guides: <a href="https://uncommonlydone.com/tools/vivaldi-tile-viz"><strong>uncommonlydone.com/tools/vivaldi-tile-viz</strong></a></p>
 <br/>
+<blockquote>
+  <strong>This project is archived.</strong> Development and maintenance have stopped. The source and installation instructions remain available for reference, but compatibility with future Vivaldi releases is not maintained and no new bug fixes or feature work is planned.
+</blockquote>
+<br/>
 <p align="center">
   <a rel="noreferrer noopener" href="https://uncommonlydone.com/tools/vivaldi-tile-viz"><img alt="Interactive Showcase" src="https://img.shields.io/badge/Showcase-uncommonlydone.com%2Ftools%2Fvivaldi--tile--viz-c42b2f.svg?&style=for-the-badge"></a>
 </p>
@@ -121,6 +125,9 @@ Both files are required, and they are installed in different places. Check them 
 
 ## Development
 
+> [!NOTE]
+> This repository is archived. Development commands remain documented for anyone who wishes to fork or maintain the project independently.
+
 The mod itself has no runtime dependencies or build step. [Node.js](https://nodejs.org/) 22+ and [pnpm](https://pnpm.io/) are only needed to run the linter and tests.
 
 ```bash
@@ -141,7 +148,7 @@ Notes:
 
 ## Documentation & Policies
 
-We are committed to maintaining a secure, lightweight, and private tool:
+The project source and documentation remain public:
 
 - **[Interactive Showcase & Guides](https://uncommonlydone.com/tools/vivaldi-tile-viz)**: Official tool page, visual guides, and interactive walkthrough.
 - **[Privacy Policy](PRIVACY.md)**: Zero network calls, zero data collection, and fully stateless local processing.
