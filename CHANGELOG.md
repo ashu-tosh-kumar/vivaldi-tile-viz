@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## Archived - 2026-12-18
+
+### Changed
+
+- **Repository archived**: Development and maintenance have stopped. Existing source and documentation remain available for reference and independent forks.
+- **Contribution and support policy**: README, contribution, privacy, and security documentation now clearly state that no new issues, pull requests, bug fixes, feature work, or security updates are planned.
+
+---
+
 ## [v1.2.0] - 2026-11-02
 
 ### Added
